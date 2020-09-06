@@ -7,6 +7,7 @@
 _& - background mode, can check connection in console without it_
 
 3. Add run_modem.sh to rc.local or crontab
+
 Links:
 * [http://robocraft.ru/blog/electronics/3131.html](http://robocraft.ru/blog/electronics/3131.html)
 * https://medium.com/@kotvaska/internet-for-raspbery-pi-abcc46ff24f1
