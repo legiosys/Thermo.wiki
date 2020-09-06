@@ -5,6 +5,7 @@
 >`sudo /home/pi/3g/umtskeeper --sakisoperators "USBINTERFACE='0' OTHER='USBMODEM' USBMODEM='12d1:1506' APN='CUSTOM_APN' CUSTOM_APN='internet.mts.ru' SIM_PIN='0000' APN_USER='mts' APN_PASS='mts'" --sakisswitches "--sudo --console" --devicename 'Huawei' --log --silent --nat 'no' &`
 
 _& - background mode, can check connection in console without it_
+
 3. Add run_modem.sh to rc.local or crontab
 Links:
 * [http://robocraft.ru/blog/electronics/3131.html](http://robocraft.ru/blog/electronics/3131.html)
