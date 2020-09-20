@@ -34,3 +34,5 @@ export PATH=$PATH:/home/pi/dotnet-arm
 
 Links:
 * https://edi.wang/post/2019/9/29/setup-net-core-30-runtime-and-sdk-on-raspberry-pi-4
+
+Hi-Link eth1 192.168.8.*
